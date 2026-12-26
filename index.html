@@ -753,7 +753,7 @@ function render() {
   const start = (state.page - 1) * state.size;
   const slice = list.slice(start, start + state.size);
 
-  countText.textContent = `${list.length}`;
+  countText.textContent = `${list.length} modela`;
   clearSearch.style.display = state.q ? "grid" : "none";
   updateSummary();
 
